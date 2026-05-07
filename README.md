@@ -1,1 +1,1 @@
-NTU EEE AI/RObotics Engineer
+NTU EEE AI/Robotics Engineer
