@@ -1,4 +1,4 @@
-### Yuhong Chen
+### ForthgoerGa
 
 **AI & Robotics Engineer** · NTU Singapore  
 Building embodied manipulation systems, scalable simulation pipelines, and LLM/VLM infrastructure.
